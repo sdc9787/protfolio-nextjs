@@ -47,10 +47,17 @@ export type Project = {
   skills?: ProjectSkillGroups;
 };
 
+export type education = {
+  title: string;
+  period: string;
+  content: string[];
+};
+
 export type RootData = {
   aboutMe: AboutMeItem[];
   skills: SkillItem[];
   projects: Project[];
+  education: education[];
 };
 
 export default RootData;
