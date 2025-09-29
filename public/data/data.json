@@ -16,26 +16,35 @@
       "bold": ["효율적인 협업 환경을 구축", "원활한 커뮤니케이션"]
     }
   ],
-  "skills": [
-    { "name": "HTML", "img": "/skill/HTML.svg" },
-    { "name": "CSS", "img": "/skill/CSS.svg" },
-    { "name": "JavaScript", "img": "/skill/JavaScript.svg" },
-    { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
-    { "name": "React", "img": "/skill/React-Light.svg" },
-    { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
-    { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
-    { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
-    { "name": "Msw", "img": "/skill/Msw.svg" },
-    { "name": "Redux", "img": "/skill/Redux.svg" },
-    { "name": "Zustand", "img": "/skill/Zustand.svg" },
-    { "name": "AWS", "img": "/skill/AWS-Light.svg" },
-    { "name": "Cloudflare", "img": "/skill/Cloudflare-Light.svg" },
-    { "name": "Vercel", "img": "/skill/vercel.svg" },
-    { "name": "Git", "img": "/skill/Git.svg" },
-    { "name": "Jira", "img": "/skill/Jira.svg" },
-    { "name": "Postman", "img": "/skill/Postman.svg" },
-    { "name": "Swagger", "img": "/skill/Swagger.svg" }
-  ],
+
+  "skills": {
+    "Frontend": [
+      { "name": "HTML", "img": "/skill/HTML.svg" },
+      { "name": "CSS", "img": "/skill/CSS.svg" },
+      { "name": "JavaScript", "img": "/skill/JavaScript.svg" },
+      { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
+      { "name": "React", "img": "/skill/React-Light.svg" },
+      { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+      { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
+      { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
+      { "name": "Msw", "img": "/skill/Msw.svg" }
+    ],
+    "StateManagement": [
+      { "name": "Redux", "img": "/skill/Redux.svg" },
+      { "name": "Zustand", "img": "/skill/Zustand.svg" }
+    ],
+    "Deployment": [
+      { "name": "AWS", "img": "/skill/AWS-Light.svg" },
+      { "name": "Cloudflare", "img": "/skill/Cloudflare-Light.svg" },
+      { "name": "Vercel", "img": "/skill/Vercel-Light.svg" }
+    ],
+    "Tools": [
+      { "name": "Git", "img": "/skill/Git.svg" },
+      { "name": "Jira", "img": "/skill/Jira.svg" },
+      { "name": "Postman", "img": "/skill/Postman.svg" },
+      { "name": "Swagger", "img": "/skill/Swagger.svg" }
+    ]
+  },
   "projects": [
     {
       "title": "반려동물 돌보미 플랫폼",

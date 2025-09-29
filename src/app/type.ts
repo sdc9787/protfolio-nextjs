@@ -1,7 +1,7 @@
 export type AboutMeItem = {
   title: string;
   content: string[];
-  bold?: string[];
+  bold: string[];
 };
 
 export type SkillItem = {
@@ -10,15 +10,15 @@ export type SkillItem = {
 };
 
 export type ProjectSkillGroups = {
-  Frontend?: SkillItem[];
-  StateManagement?: SkillItem[];
-  Deployment?: SkillItem[];
-  Tools?: SkillItem[];
+  Frontend: SkillItem[];
+  StateManagement: SkillItem[];
+  Deployment: SkillItem[];
+  Tools: SkillItem[];
 };
 
 export type ProjectOverview = {
   content: string;
-  contentDetail?: string[];
+  contentDetail: string[];
 };
 
 export type ProjectDetailBlock = {
@@ -34,17 +34,17 @@ export type TroubleshootingItem = {
 export type Project = {
   title: string;
   content: string;
-  projectOverview?: ProjectOverview;
-  detailContent?: ProjectDetailBlock[];
-  troubleshooting?: TroubleshootingItem[];
-  team?: string;
-  role?: string;
-  period?: string;
-  imgUrl?: string;
-  img?: number | string | null;
-  link?: string | null;
-  github?: string | null;
-  skills?: ProjectSkillGroups;
+  projectOverview: ProjectOverview;
+  detailContent: ProjectDetailBlock[];
+  troubleshooting: TroubleshootingItem[];
+  team: string;
+  role: string;
+  period: string;
+  imgUrl: string;
+  img: number | string | null;
+  link: string | null;
+  github: string;
+  skills: ProjectSkillGroups;
 };
 
 export type education = {
@@ -53,11 +53,11 @@ export type education = {
   content: string[];
 };
 
-export type RootData = {
+export type Data = {
   aboutMe: AboutMeItem[];
-  skills: SkillItem[];
+  skills: ProjectSkillGroups;
   projects: Project[];
   education: education[];
 };
 
-export default RootData;
+export type SectionMenu = "home" | "about" | "skill" | "project" | "education" | "contact";
