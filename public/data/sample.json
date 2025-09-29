@@ -1,6 +1,0 @@
-{
-  "site": "protfolio-nextjs",
-  "version": "1.0",
-  "updated": "2025-09-25",
-  "projects": [{ "id": 1, "title": "Example Project", "description": "This is a sample entry served from public/data/sample.json" }]
-}

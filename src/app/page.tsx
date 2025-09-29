@@ -1,7 +1,7 @@
-import { getSampleDataServer } from "../lib/getSampleData";
+import { getDataServer } from "../lib/getData";
 
 export default async function Home() {
-  const data = await getSampleDataServer();
+  const data = await getDataServer();
 
   return (
     <main style={{ padding: "3rem", maxWidth: 900, margin: "0 auto" }}>
