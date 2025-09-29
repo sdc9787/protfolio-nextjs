@@ -32,7 +32,9 @@
     { "name": "Cloudflare", "img": "/skill/Cloudflare-Light.svg" },
     { "name": "Vercel", "img": "/skill/vercel.svg" },
     { "name": "Git", "img": "/skill/Git.svg" },
-    { "name": "Jira", "img": "/skill/Jira.svg" }
+    { "name": "Jira", "img": "/skill/Jira.svg" },
+    { "name": "Postman", "img": "/skill/Postman.svg" },
+    { "name": "Swagger", "img": "/skill/Swagger.svg" }
   ],
   "projects": [
     {
@@ -166,6 +168,30 @@
         "content": "이 프로젝트는 Next.js의 최신 기능을 활용하여 관리자용 대시보드를 개발하였습니다. 사용자 인증 및 권한 관리 기능을 통해 보안을 강화하였습니다.",
         "contentDetail": ["Next.js middleware를 활용한 인증 및 권한 관리", "http only cookies를 활용한 보안 강화"]
       },
+      "detailContent": [
+        {
+          "title": "Next.js Middleware 활용",
+          "content": ["Next.js의 middleware 기능을 활용하여 요청 전 처리 로직 구현", "인증 및 권한 관리 기능을 효율적으로 처리"]
+        },
+        {
+          "title": "보안 강화",
+          "content": ["http only cookies를 활용하여 XSS 공격 방지", "JWT 토큰을 이용한 안전한 인증 시스템 구축"]
+        }
+      ],
+      "troubleshooting": [
+        {
+          "title": "Middleware 성능 최적화",
+          "content": "Next.js Middleware를 활용한 인증 및 권한 관리 기능 구현 시, 초기 로직이 복잡하여 성능 저하가 발생하는 문제를 발견했습니다. 이를 해결하기 위해 미들웨어 로직을 간소화하고, 불필요한 연산을 제거하여 응답 속도를 개선했습니다."
+        },
+        {
+          "title": "보안 취약점 해결",
+          "content": "http only cookies를 활용한 인증 시스템 도입 과정에서, 쿠키 설정이 잘못되어 XSS 공격에 취약한 부분이 발견되었습니다. 이를 해결하기 위해 쿠키 설정을 재검토하고, Secure 및 SameSite 속성을 추가하여 보안을 강화했습니다."
+        },
+        {
+          "title": "JWT 토큰 관리 문제 해결",
+          "content": "JWT 토큰의 만료 및 갱신 로직에서 발생하는 인증 오류 문제를 발견했습니다. 이를 해결하기 위해 토큰 갱신 로직을 명확히 정의하고, 클라이언트와 서버 간의 토큰 상태를 일관되게 관리할 수 있도록 개선했습니다."
+        }
+      ],
       "team": "2인 팀 프로젝트[FE 1, BE 1]",
       "role": "프로젝트 기획 및 FE 개발 기여도 100%",
       "period": "2025.06 ~ 2025.07",
@@ -187,6 +213,128 @@
           { "name": "Postman", "img": "/skill/Postman.svg" }
         ]
       }
+    },
+    {
+      "title": "팀 스터디 투두리스트",
+      "content": "스터디 팀원들과 함께하는 스터디 투두리스트입니다. 스터디 내 공용 및 개인 투두 관리 기능과 노트 작성 및 진행률 공유를 통한 효율적인 스터디 관리를 지원합니다.",
+      "projectOverview": {
+        "content": "이 프로젝트는 스터디 팀원들과의 효율적인 협업과 투두 관리, 노트 작성 및 진행률 공유를 통해 스터디의 생산성을 높이기 위해 개발되었습니다.",
+        "contentDetail": ["공용 및 개인 투두 관리 기능 제공", "투두별 노트 작성 및 관리", "진행률 공유를 통한 동기부여 향상"]
+      },
+      "detailContent": [
+        {
+          "title": "투두 관리 기능",
+          "content": ["공용 및 개인 투두 관리 기능 구현", "투두별 노트 작성 및 관리 기능 제공"]
+        },
+        {
+          "title": "진행률 공유 기능",
+          "content": ["투두 진행률을 팀원들과 공유하는 기능 구현", "진행률 시각화를 통한 동기부여 향상"]
+        }
+      ],
+      "troubleshooting": [
+        {
+          "title": "실시간 동기화 문제 해결",
+          "content": "스터디 투두리스트에서 여러 사용자가 동시에 작업할 때 발생하는 실시간 동기화 문제를 해결하기 위해 WebSocket을 도입하여 변경 사항이 즉시 반영되도록 구현했습니다."
+        },
+        {
+          "title": "진행률 시각화 오류 수정",
+          "content": "진행률 시각화 기능에서 특정 조건에서 잘못된 값이 표시되는 오류를 발견했습니다. 이를 해결하기 위해 진행률 계산 로직을 재검토하고, 경계 조건을 명확히 정의하여 정확한 시각화를 구현했습니다."
+        },
+        {
+          "title": "사용자 경험 개선",
+          "content": "초기 사용자 피드백을 통해 UI/UX 개선이 필요하다는 의견을 받았습니다. 이를 반영하여 인터페이스를 직관적으로 재설계하고, 반응형 디자인을 적용하여 다양한 기기에서 최적의 사용자 경험을 제공하도록 개선했습니다."
+        }
+      ],
+      "team": "7인 팀 프로젝트[FE 4, BE 2, DE 1]",
+      "role": "프로젝트 기획 및 FE 기본 구조 및 대시보드 개발",
+      "period": "2025.07 ~ 2025.08",
+      "imgUrl": "todoList",
+      "img": 4,
+      "link": "https://modudo.shop",
+      "github": "https://github.com/CODEIT-FESI-10-5/frontend",
+      "skills": {
+        "Frontend": [
+          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
+          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
+          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
+          { "name": "Msw", "img": "/skill/Msw.svg" }
+        ],
+        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
+        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
+        "Tools": [
+          { "name": "Git", "img": "/skill/Git.svg" },
+          { "name": "Jira", "img": "/skill/Jira.svg" },
+          { "name": "Swagger", "img": "/skill/Swagger.svg" }
+        ]
+      }
+    },
+    {
+      "title": "AI 이력서/자기소개서 첨삭 서비스",
+      "content": "사용자가 작성한 이력서와 자기소개서를 AI가 분석하고 첨삭을 제공하는 서비스입니다. 사용자는 첨삭된 내용으로 모의 면접을 연습할 수 있습니다.",
+      "projectOverview": {
+        "content": "AI 기술을 활용하여 사용자가 작성한 이력서와 자기소개서를 분석하고, 개선할 수 있는 첨삭 서비스를 제공하는 것을 목표로 합니다. 또한, 사용자가 첨삭된 내용을 바탕으로 모의 면접을 연습할 수 있는 기능도 포함되어 있습니다.",
+        "contentDetail": ["AI 기반 이력서 및 자기소개서 첨삭 기능 제공", "첨삭된 내용을 바탕으로 모의 면접 연습 기능 제공"]
+      },
+      "detailContent": [
+        {
+          "title": "AI 첨삭 기능",
+          "content": ["사용자가 작성한 이력서와 자기소개서를 AI가 분석하여 첨삭 제공", "첨삭된 내용을 바탕으로 사용자가 개선할 수 있는 구체적인 피드백 제공"]
+        },
+        {
+          "title": "모의 면접 연습 기능",
+          "content": ["첨삭된 내용을 바탕으로 사용자가 모의 면접을 연습할 수 있는 기능 구현", "음성 인식 및 피드백 제공을 통해 실제 면접 대비 가능"]
+        }
+      ],
+      "troubleshooting": [
+        {
+          "title": "AI 분석 정확도 개선",
+          "content": "초기 AI 모델이 제공하는 첨삭의 정확도가 낮아 사용자 만족도가 떨어지는 문제를 발견했습니다. 이를 해결하기 위해 다양한 이력서 및 자기소개서 데이터를 수집하여 모델을 재학습시키고, 피드백 루프를 통해 지속적으로 성능을 개선했습니다."
+        },
+        {
+          "title": "음성 인식 오류 수정",
+          "content": "모의 면접 연습 기능에서 음성 인식이 특정 발음이나 억양에서 오류를 발생시키는 문제를 발견했습니다. 이를 해결하기 위해 음성 인식 엔진의 설정을 최적화하고, 다양한 발음 데이터를 추가하여 인식률을 향상시켰습니다."
+        },
+        {
+          "title": "사용자 인터페이스 개선",
+          "content": "사용자 피드백을 통해 인터페이스가 직관적이지 않다는 의견을 받았습니다. 이를 반영하여 UI/UX 디자인을 재검토하고, 사용자 흐름을 단순화하여 누구나 쉽게 사용할 수 있도록 개선했습니다."
+        }
+      ],
+      "team": "5인 팀 프로젝트[FE 1, BE 4]",
+      "role": "FE 개발 기여도 100%",
+      "period": "2025.09 ~ 2025.10",
+      "imgUrl": "CvMento",
+      "img": 5,
+      "link": "https://cvmento.shop",
+      "github": "https://github.com/sdc9787/AIBE2_FinalProject_CodeHansabari_FE",
+      "skills": {
+        "Frontend": [
+          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
+          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
+          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
+          { "name": "Msw", "img": "/skill/Msw.svg" }
+        ],
+        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
+        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
+        "Tools": [
+          { "name": "Git", "img": "/skill/Git.svg" },
+          { "name": "Jira", "img": "/skill/Jira.svg" },
+          { "name": "Swagger", "img": "/skill/Swagger.svg" }
+        ]
+      }
+    }
+  ],
+  "education": [
+    {
+      "title": "코드잇 프론트엔드 단기심화",
+      "content": "2025.06 ~ 2025.08",
+      "details": ["Next.js, Tanstack Query, Msw 등 프론트엔드 기술 습득", "백엔드, 디자이너와의 협업을 통한 실무 경험 쌓기", "코드 리뷰 및 피드백을 통한 코드 품질 향상"]
+    },
+    {
+      "title": "성결대학교",
+      "content": "2019.03 ~ 2025.02",
+      "details": ["자료구조, 알고리즘, 운영체제 등의 컴퓨터 공학 기초 지식 습득"]
     }
   ]
 }

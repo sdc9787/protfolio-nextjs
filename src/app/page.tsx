@@ -1,5 +1,6 @@
 import { getDataServer } from "../lib/getData";
 
+
 export default async function Home() {
   const data = await getDataServer();
 
