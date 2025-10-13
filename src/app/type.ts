@@ -48,6 +48,7 @@ export type Project = {
 
 export type education = {
   title: string;
+  subtitle: string;
   period: string;
   content: string[];
 };

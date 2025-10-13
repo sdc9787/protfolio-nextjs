@@ -8,6 +8,7 @@ import { Modal } from "./components/Modal";
 import ProjectSection from "./components/project";
 import SkillSection from "./components/skill";
 import AboutSection from "./components/about";
+import EducationSection from "./components/education";
 
 export default function Home() {
   // 포토폴리오 데이터
@@ -54,7 +55,7 @@ export default function Home() {
   }, []); // 빈 의존성 배열로 마운트 시 한 번만 실행
 
   // 섹션 메뉴
-  const sectionMenu: SectionMenu[] = ["home", "about", "skill", "project", "education", "contact"];
+  const sectionMenu: SectionMenu[] = ["home", "about", "skill", "project", "education"];
   const [activeSection, setActiveSection] = useState<SectionMenu>("home");
 
   // 선택된 프로젝트
@@ -160,6 +161,9 @@ export default function Home() {
 
       {/* projects */}
       <ProjectSection projects={data.projects} onProjectClick={openProjectModal} />
+
+      {/* education */}
+      <EducationSection education={data.education} />
 
       {/* Project Detail Modal */}
       <Modal isOpen={!!selectedProject} onClose={closeProjectModal} selectedProject={selectedProject!} />
