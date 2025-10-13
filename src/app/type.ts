@@ -16,11 +16,6 @@ export type ProjectSkillGroups = {
   Tools: SkillItem[];
 };
 
-export type ProjectOverview = {
-  content: string;
-  contentDetail: string[];
-};
-
 export type ProjectDetailBlock = {
   title: string;
   content: string[];
@@ -28,13 +23,17 @@ export type ProjectDetailBlock = {
 
 export type TroubleshootingItem = {
   title: string;
-  content: string;
+  problem: string;
+  cause: string;
+  solution: string;
 };
 
 export type Project = {
   title: string;
   content: string;
-  projectOverview: ProjectOverview;
+  projectFunction: string[];
+  projectGoal: string;
+  projectOverview: string;
   detailContent: ProjectDetailBlock[];
   troubleshooting: TroubleshootingItem[];
   team: string;
