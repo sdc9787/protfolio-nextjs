@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import { AboutMeItem } from "../type";
 
-export default function About(data: { aboutMe: AboutMeItem[] }) {
+export default function AboutSection(data: { aboutMe: AboutMeItem[] }) {
   // 하이라이트 텍스트 컴포넌트
   const HighlightedText = useCallback(({ text, boldWords }: { text: string; boldWords: string[] }) => {
     if (!boldWords.length) return <>{text}</>;

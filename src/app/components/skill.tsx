@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Data, SkillItem } from "../type";
 
-export default function Skill({ data }: { data: Data }) {
+export default function SkillSection({ data }: { data: Data }) {
   return (
     <section id="skill" data-aos="fade-up" className="w-full max-w-4xl flex flex-col gap-8 sm:gap-10 md:gap-12 mb-16 sm:mb-20 md:mb-24">
       <h2 className="text-xl sm:text-2xl md:text-3xl font-bold relative pb-1 sm:pb-2 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-12 sm:after:w-14 md:after:w-16 after:h-1 after:bg-blue-500 after:rounded">Skills</h2>
