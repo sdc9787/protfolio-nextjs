@@ -22,6 +22,7 @@
       { "name": "HTML", "img": "/skill/HTML.svg" },
       { "name": "CSS", "img": "/skill/CSS.svg" },
       { "name": "JavaScript", "img": "/skill/JavaScript.svg" },
+
       { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
       { "name": "React", "img": "/skill/React-Light.svg" },
       { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
@@ -47,61 +48,177 @@
   },
   "projects": [
     {
-      "title": "반려동물 돌보미 플랫폼",
-      "content": "반려동물을 위한 돌보미 플랫폼으로, 산책 및 돌봄 매칭, 커뮤니티, 플레이스(지도)등의 서비스를 제공합니다.",
-      "projectOverview": {
-        "content": "저희 팀원은 1인 가구와 반려동물 양육 가구의 증가에 주목하여, 전문적인 반려동물 산책 대행 서비스인 Dog Walker에서 아이디어를 착안하였습니다.",
-        "contentDetail": ["산책 대행 및 돌봄 서비스 제공", "반려동물 동반 가능 장소 안내 기능 제공", "반려동물 관련 정보 공유 및 소통을 위한 커뮤니티 기능 제공"]
-      },
+      "title": "자기소개서 AI 첨삭 서비스",
+      "content": "사용자가 작성한 자기소개서를 AI가 분석하고 첨삭을 제공하는 서비스입니다. 사용자는 첨삭된 내용으로 모의 면접을 연습할 수 있습니다.",
+      "projectFunction": ["AI 기반 자기소개서 첨삭 기능 제공", "첨삭된 내용을 바탕으로 모의 면접 연습 기능 제공", "이력서 변환 기능 및 다운로드 제공", "관리자 페이지 구현"],
+      "projectGoal": "이번 프로젝트에서는 새롭게 습득한 기술(TanStack Query, Msw)을 연습하고, 관리자 페이지를 중점적으로 개발했습니다.",
+      "projectOverview": "취업 준비 과정에서 많은 구직자들이 이력서와 자기소개서를 효율적으로 개선하기 어렵고, 전문적인 피드백을 받기 위해서는 시간과비용이 많이 드는 문제가 있었습니다. 또한 기존 서비스들은 단순 문장 교정에 그치거나, 실제 면접 대비로 이어지지 않는 한계가 있었습니다.",
       "detailContent": [
         {
-          "title": "웹소켓을 활용한 실시간 위치 공유 및 채팅",
-          "content": ["웹소켓을 이용해 실시간 위치 공유 및 채팅 기능 구현", "사용자가 원하는 시간에 반려동물의 실시간 위치 확인 가능"]
+          "title": "프로젝트 기획 및 설계",
+          "content": ["프로젝트 초기 기획 단계에서 요구사항 분석 및 기능 정의", "Figma를 활용하여 UI/UX 디자인 및 프로토타입 제작"]
         },
         {
-          "title": "회원 관리 및 보안을 위한 JWT 인증",
-          "content": ["회원가입 시 이메일 인증을 통한 계정 활성화", "소셜 로그인 기능 지원으로 간편한 회원가입 제공", "JWT를 활용한 로그인 및 사용자 인증 강화"]
+          "title": "Msw를 활용한 프론트엔드 개발",
+          "content": ["Msw를 활용하여 백엔드 API를 모킹하고, 프론트엔드 개발 및 테스트 진행", "백엔드와 병렬 개발을 통해 개발 효율성 향상"]
         },
         {
-          "title": "Toss Payments API를 활용한 결제 시스템",
-          "content": ["Toss Payments API를 이용한 결제 시스템 구현", "안전하고 편리한 결제 프로세스 제공"]
+          "title": "middleware를 사용한 관리자 페이지 구현",
+          "content": ["middleware를 사용하여 관리자 페이지의 보안 강화", "관리자 전용 기능 구현 및 사용자 관리 기능 제공"]
+        },
+        {
+          "title": "TanStack Query를 활용한 데이터 관리",
+          "content": ["TanStack Query를 활용하여 서버 상태 관리 및 데이터 패칭 최적화", "캐싱 및 자동 갱신 기능을 통해 사용자 경험 향상"]
         }
       ],
       "troubleshooting": [
         {
-          "title": "실시간 위치 공유 최적화",
-          "content": "웹소켓을 활용한 실시간 위치 공유 기능 구현 시, 빈번한 위치 업데이트로 인한 서버 부하 문제를 해결하기 위해 위치 업데이트 빈도를 조절하고, 클라이언트 측에서 불필요한 요청을 최소화하는 로직을 추가했습니다."
+          "title": "React-pdf Font 미적용 문제 해결",
+          "problem": "React-pdf 라이브러리를 사용하여 PDF 문서를 렌더링할 때, 폰트가 제대로 적용되지 않는 문제를 발견했습니다.",
+          "cause": "현재 프로젝트에서는 구글 폰트를 사용하고 있었으나, React-pdf가 기본적으로 웹 폰트를 지원하지 않아 폰트가 올바르게 렌더링되지 않았습니다.",
+          "solution": "해결책으로, 필요한 폰트 파일을 프로젝트에 추가하고, React-pdf의 Font.register 메서드를 사용하여 폰트를 등록했습니다. 이를 통해 PDF 문서에서 원하는 폰트가 올바르게 적용되도록 했습니다."
         },
         {
-          "title": "JWT 인증 보안 강화",
-          "content": "JWT 토큰의 유효기간 설정 및 리프레시 토큰 발급을 통해 보안을 강화하고, 토큰 탈취 시 피해를 최소화하는 방안을 도입했습니다."
+          "title": "Refresh Token 갱신 문제 해결",
+          "problem": "Access Token이 만료된 후, Refresh Token을 사용하여 새로운 Access Token을 발급받는 과정에서 Refresh Token이 정상적으로 쿠키에 저장되지 않는 문제를 발견했습니다.",
+          "cause": "일반적인 fetch 요청에서는 Refresh Token이 정상적으로 쿠키에 저장되었으나, middleware를 통한 요청에서는 쿠키가 클라이언트에 전달되지 않는 문제가 있었습니다. 이는 middleware가 쿠키를 처리하는 방식과 관련이 있었습니다.",
+          "solution": "해결책으로, Access Token이 만료됬을때 Refresh 페이지로 리다이렉트 시키는 방식으로 변경했습니다. 이를 통해 Refresh Token이 쿠키에 정상적으로 저장되고, 새로운 Access Token을 발급받을 수 있도록 했습니다."
         },
         {
-          "title": "결제 시스템 안정성 확보",
-          "content": "Toss Payments API 연동 시 발생할 수 있는 네트워크 오류 및 결제 실패 상황에 대비하여, 재시도 로직과 사용자에게 명확한 오류 메시지를 제공하는 기능을 구현했습니다."
+          "title": "글로벌 로딩 모달중 이동시 유지 문제 해결",
+          "problem": "글로벌 로딩 모달이 활성화된 상태에서 페이지 이동 시, 모달이 유지되는 문제를 발견했습니다.",
+          "cause": "글로벌 상태 관리 라이브러리인 Zustand를 사용하여 로딩 상태를 관리하고 있었으나, 페이지 이동 시 로딩 상태가 초기화되지 않아 모달이 계속 표시되는 문제가 있었습니다.",
+          "solution": "해결책으로, Router Handler를 사용하여 페이지 이동 시 로딩 상태를 초기화하도록 구현했습니다. 이를 통해 페이지 이동 시 모달이 정상적으로 사라지도록 했습니다."
         }
       ],
-      "team": "3인 팀 프로젝트[FE 1, BE 2]",
-      "role": "프로젝트 기획 및 FE 개발 기여도 100%",
-      "period": "2024.03 ~ 2024.06",
-      "imgUrl": "pet",
-      "img": 19,
-      "link": null,
-      "github": "https://github.com/sdc9787/pet-sitter-pwa",
+      "team": "5인 팀 프로젝트[FE 1, BE 4]",
+      "role": "FE 개발 기여도 100%",
+      "period": "2025.09 ~ 2025.09",
+      "imgUrl": "CvMento",
+      "img": 5,
+      "link": "https://cvmento.shop",
+      "github": "https://github.com/sdc9787/AIBE2_FinalProject_CodeHansabari_FE",
       "skills": {
         "Frontend": [
-          { "name": "React", "img": "/skill/React-Light.svg" },
+          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
           { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
           { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
-          { "name": "PWA", "img": "/skill/PWA.svg" }
+          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
+          { "name": "Msw", "img": "/skill/Msw.svg" }
         ],
-        "StateManagement": [{ "name": "Redux", "img": "/skill/Redux.svg" }],
-        "Deployment": [
-          { "name": "AWS", "img": "/skill/AWS-Light.svg" },
-          { "name": "Cloudflare", "img": "/skill/Cloudflare-Light.svg" }
-        ],
+        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
+        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
         "Tools": [
           { "name": "Git", "img": "/skill/Git.svg" },
+          { "name": "Jira", "img": "/skill/Jira.svg" },
+          { "name": "Swagger", "img": "/skill/Swagger.svg" }
+        ]
+      }
+    },
+    {
+      "title": "팀 스터디 투두리스트",
+      "content": "스터디 팀원들과 함께하는 스터디 투두리스트입니다. 스터디 내 공용 및 개인 투두 관리 기능과 노트 작성 및 진행률 공유를 통한 효율적인 스터디 관리를 지원합니다.",
+      "projectOverview": {
+        "content": "이 프로젝트는 스터디 팀원들과의 효율적인 협업과 투두 관리, 노트 작성 및 진행률 공유를 통해 스터디의 생산성을 높이기 위해 개발되었습니다.",
+        "contentDetail": ["공용 및 개인 투두 관리 기능 제공", "투두별 노트 작성 및 관리", "진행률 공유를 통한 동기부여 향상"]
+      },
+      "detailContent": [
+        {
+          "title": "투두 관리 기능",
+          "content": ["공용 및 개인 투두 관리 기능 구현", "투두별 노트 작성 및 관리 기능 제공"]
+        },
+        {
+          "title": "진행률 공유 기능",
+          "content": ["투두 진행률을 팀원들과 공유하는 기능 구현", "진행률 시각화를 통한 동기부여 향상"]
+        }
+      ],
+      "troubleshooting": [
+        {
+          "title": "실시간 동기화 문제 해결",
+          "content": "스터디 투두리스트에서 여러 사용자가 동시에 작업할 때 발생하는 실시간 동기화 문제를 해결하기 위해 WebSocket을 도입하여 변경 사항이 즉시 반영되도록 구현했습니다."
+        },
+        {
+          "title": "진행률 시각화 오류 수정",
+          "content": "진행률 시각화 기능에서 특정 조건에서 잘못된 값이 표시되는 오류를 발견했습니다. 이를 해결하기 위해 진행률 계산 로직을 재검토하고, 경계 조건을 명확히 정의하여 정확한 시각화를 구현했습니다."
+        },
+        {
+          "title": "사용자 경험 개선",
+          "content": "초기 사용자 피드백을 통해 UI/UX 개선이 필요하다는 의견을 받았습니다. 이를 반영하여 인터페이스를 직관적으로 재설계하고, 반응형 디자인을 적용하여 다양한 기기에서 최적의 사용자 경험을 제공하도록 개선했습니다."
+        }
+      ],
+      "team": "7인 팀 프로젝트[FE 4, BE 2, DE 1]",
+      "role": "프로젝트 기획 및 FE 기본 구조 및 대시보드 개발",
+      "period": "2025.07 ~ 2025.08",
+      "imgUrl": "todoList",
+      "img": 4,
+      "link": "https://modudo.shop",
+      "github": "https://github.com/CODEIT-FESI-10-5/frontend",
+      "skills": {
+        "Frontend": [
+          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
+          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
+          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
+          { "name": "Msw", "img": "/skill/Msw.svg" }
+        ],
+        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
+        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
+        "Tools": [
+          { "name": "Git", "img": "/skill/Git.svg" },
+          { "name": "Jira", "img": "/skill/Jira.svg" },
+          { "name": "Swagger", "img": "/skill/Swagger.svg" }
+        ]
+      }
+    },
+    {
+      "title": "Next.js 관리자용 대시보드",
+      "content": "Next.js middleware를 활용한 관리자용 대시보드입니다. 사용자 인증 및 권한 관리를 위한 기능을 포함하고 있습니다.",
+      "projectOverview": {
+        "content": "이 프로젝트는 Next.js의 최신 기능을 활용하여 관리자용 대시보드를 개발하였습니다. 사용자 인증 및 권한 관리 기능을 통해 보안을 강화하였습니다.",
+        "contentDetail": ["Next.js middleware를 활용한 인증 및 권한 관리", "http only cookies를 활용한 보안 강화"]
+      },
+      "detailContent": [
+        {
+          "title": "Next.js Middleware 활용",
+          "content": ["Next.js의 middleware 기능을 활용하여 요청 전 처리 로직 구현", "인증 및 권한 관리 기능을 효율적으로 처리"]
+        },
+        {
+          "title": "보안 강화",
+          "content": ["http only cookies를 활용하여 XSS 공격 방지", "JWT 토큰을 이용한 안전한 인증 시스템 구축"]
+        }
+      ],
+      "troubleshooting": [
+        {
+          "title": "Middleware 성능 최적화",
+          "content": "Next.js Middleware를 활용한 인증 및 권한 관리 기능 구현 시, 초기 로직이 복잡하여 성능 저하가 발생하는 문제를 발견했습니다. 이를 해결하기 위해 미들웨어 로직을 간소화하고, 불필요한 연산을 제거하여 응답 속도를 개선했습니다."
+        },
+        {
+          "title": "보안 취약점 해결",
+          "content": "http only cookies를 활용한 인증 시스템 도입 과정에서, 쿠키 설정이 잘못되어 XSS 공격에 취약한 부분이 발견되었습니다. 이를 해결하기 위해 쿠키 설정을 재검토하고, Secure 및 SameSite 속성을 추가하여 보안을 강화했습니다."
+        },
+        {
+          "title": "JWT 토큰 관리 문제 해결",
+          "content": "JWT 토큰의 만료 및 갱신 로직에서 발생하는 인증 오류 문제를 발견했습니다. 이를 해결하기 위해 토큰 갱신 로직을 명확히 정의하고, 클라이언트와 서버 간의 토큰 상태를 일관되게 관리할 수 있도록 개선했습니다."
+        }
+      ],
+      "team": "2인 팀 프로젝트[FE 1, BE 1]",
+      "role": "프로젝트 기획 및 FE 개발 기여도 100%",
+      "period": "2025.06 ~ 2025.07",
+      "imgUrl": "adminDashboard",
+      "img": 3,
+      "link": "https://senahaza.store",
+      "github": "https://github.com/msw-Hub/senahaza",
+      "skills": {
+        "Frontend": [
+          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
+          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" }
+        ],
+        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
+        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
+        "Tools": [
+          { "name": "Git", "img": "/skill/Git.svg" },
+          { "name": "Jira", "img": "/skill/Jira.svg" },
           { "name": "Postman", "img": "/skill/Postman.svg" }
         ]
       }
@@ -171,165 +288,62 @@
       }
     },
     {
-      "title": "Next.js 관리자용 대시보드",
-      "content": "Next.js middleware를 활용한 관리자용 대시보드입니다. 사용자 인증 및 권한 관리를 위한 기능을 포함하고 있습니다.",
+      "title": "반려동물 돌보미 플랫폼",
+      "content": "반려동물을 위한 돌보미 플랫폼으로, 산책 및 돌봄 매칭, 커뮤니티, 플레이스(지도)등의 서비스를 제공합니다.",
       "projectOverview": {
-        "content": "이 프로젝트는 Next.js의 최신 기능을 활용하여 관리자용 대시보드를 개발하였습니다. 사용자 인증 및 권한 관리 기능을 통해 보안을 강화하였습니다.",
-        "contentDetail": ["Next.js middleware를 활용한 인증 및 권한 관리", "http only cookies를 활용한 보안 강화"]
+        "content": "저희 팀원은 1인 가구와 반려동물 양육 가구의 증가에 주목하여, 전문적인 반려동물 산책 대행 서비스인 Dog Walker에서 아이디어를 착안하였습니다.",
+        "contentDetail": ["산책 대행 및 돌봄 서비스 제공", "반려동물 동반 가능 장소 안내 기능 제공", "반려동물 관련 정보 공유 및 소통을 위한 커뮤니티 기능 제공"]
       },
       "detailContent": [
         {
-          "title": "Next.js Middleware 활용",
-          "content": ["Next.js의 middleware 기능을 활용하여 요청 전 처리 로직 구현", "인증 및 권한 관리 기능을 효율적으로 처리"]
+          "title": "웹소켓을 활용한 실시간 위치 공유 및 채팅",
+          "content": ["웹소켓을 이용해 실시간 위치 공유 및 채팅 기능 구현", "사용자가 원하는 시간에 반려동물의 실시간 위치 확인 가능"]
         },
         {
-          "title": "보안 강화",
-          "content": ["http only cookies를 활용하여 XSS 공격 방지", "JWT 토큰을 이용한 안전한 인증 시스템 구축"]
+          "title": "회원 관리 및 보안을 위한 JWT 인증",
+          "content": ["회원가입 시 이메일 인증을 통한 계정 활성화", "소셜 로그인 기능 지원으로 간편한 회원가입 제공", "JWT를 활용한 로그인 및 사용자 인증 강화"]
+        },
+        {
+          "title": "Toss Payments API를 활용한 결제 시스템",
+          "content": ["Toss Payments API를 이용한 결제 시스템 구현", "안전하고 편리한 결제 프로세스 제공"]
         }
       ],
       "troubleshooting": [
         {
-          "title": "Middleware 성능 최적화",
-          "content": "Next.js Middleware를 활용한 인증 및 권한 관리 기능 구현 시, 초기 로직이 복잡하여 성능 저하가 발생하는 문제를 발견했습니다. 이를 해결하기 위해 미들웨어 로직을 간소화하고, 불필요한 연산을 제거하여 응답 속도를 개선했습니다."
+          "title": "실시간 위치 공유 최적화",
+          "content": "웹소켓을 활용한 실시간 위치 공유 기능 구현 시, 빈번한 위치 업데이트로 인한 서버 부하 문제를 해결하기 위해 위치 업데이트 빈도를 조절하고, 클라이언트 측에서 불필요한 요청을 최소화하는 로직을 추가했습니다."
         },
         {
-          "title": "보안 취약점 해결",
-          "content": "http only cookies를 활용한 인증 시스템 도입 과정에서, 쿠키 설정이 잘못되어 XSS 공격에 취약한 부분이 발견되었습니다. 이를 해결하기 위해 쿠키 설정을 재검토하고, Secure 및 SameSite 속성을 추가하여 보안을 강화했습니다."
+          "title": "JWT 인증 보안 강화",
+          "content": "JWT 토큰의 유효기간 설정 및 리프레시 토큰 발급을 통해 보안을 강화하고, 토큰 탈취 시 피해를 최소화하는 방안을 도입했습니다."
         },
         {
-          "title": "JWT 토큰 관리 문제 해결",
-          "content": "JWT 토큰의 만료 및 갱신 로직에서 발생하는 인증 오류 문제를 발견했습니다. 이를 해결하기 위해 토큰 갱신 로직을 명확히 정의하고, 클라이언트와 서버 간의 토큰 상태를 일관되게 관리할 수 있도록 개선했습니다."
+          "title": "결제 시스템 안정성 확보",
+          "content": "Toss Payments API 연동 시 발생할 수 있는 네트워크 오류 및 결제 실패 상황에 대비하여, 재시도 로직과 사용자에게 명확한 오류 메시지를 제공하는 기능을 구현했습니다."
         }
       ],
-      "team": "2인 팀 프로젝트[FE 1, BE 1]",
+      "team": "3인 팀 프로젝트[FE 1, BE 2]",
       "role": "프로젝트 기획 및 FE 개발 기여도 100%",
-      "period": "2025.06 ~ 2025.07",
-      "imgUrl": "adminDashboard",
-      "img": 3,
-      "link": "https://senahaza.store",
-      "github": "https://github.com/msw-Hub/senahaza",
+      "period": "2024.03 ~ 2024.06",
+      "imgUrl": "pet",
+      "img": 19,
+      "link": null,
+      "github": "https://github.com/sdc9787/pet-sitter-pwa",
       "skills": {
         "Frontend": [
-          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
+          { "name": "React", "img": "/skill/React-Light.svg" },
           { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
-          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" }
+          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
+          { "name": "PWA", "img": "/skill/PWA.svg" }
         ],
-        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
-        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
+        "StateManagement": [{ "name": "Redux", "img": "/skill/Redux.svg" }],
+        "Deployment": [
+          { "name": "AWS", "img": "/skill/AWS-Light.svg" },
+          { "name": "Cloudflare", "img": "/skill/Cloudflare-Light.svg" }
+        ],
         "Tools": [
           { "name": "Git", "img": "/skill/Git.svg" },
-          { "name": "Jira", "img": "/skill/Jira.svg" },
           { "name": "Postman", "img": "/skill/Postman.svg" }
-        ]
-      }
-    },
-    {
-      "title": "팀 스터디 투두리스트",
-      "content": "스터디 팀원들과 함께하는 스터디 투두리스트입니다. 스터디 내 공용 및 개인 투두 관리 기능과 노트 작성 및 진행률 공유를 통한 효율적인 스터디 관리를 지원합니다.",
-      "projectOverview": {
-        "content": "이 프로젝트는 스터디 팀원들과의 효율적인 협업과 투두 관리, 노트 작성 및 진행률 공유를 통해 스터디의 생산성을 높이기 위해 개발되었습니다.",
-        "contentDetail": ["공용 및 개인 투두 관리 기능 제공", "투두별 노트 작성 및 관리", "진행률 공유를 통한 동기부여 향상"]
-      },
-      "detailContent": [
-        {
-          "title": "투두 관리 기능",
-          "content": ["공용 및 개인 투두 관리 기능 구현", "투두별 노트 작성 및 관리 기능 제공"]
-        },
-        {
-          "title": "진행률 공유 기능",
-          "content": ["투두 진행률을 팀원들과 공유하는 기능 구현", "진행률 시각화를 통한 동기부여 향상"]
-        }
-      ],
-      "troubleshooting": [
-        {
-          "title": "실시간 동기화 문제 해결",
-          "content": "스터디 투두리스트에서 여러 사용자가 동시에 작업할 때 발생하는 실시간 동기화 문제를 해결하기 위해 WebSocket을 도입하여 변경 사항이 즉시 반영되도록 구현했습니다."
-        },
-        {
-          "title": "진행률 시각화 오류 수정",
-          "content": "진행률 시각화 기능에서 특정 조건에서 잘못된 값이 표시되는 오류를 발견했습니다. 이를 해결하기 위해 진행률 계산 로직을 재검토하고, 경계 조건을 명확히 정의하여 정확한 시각화를 구현했습니다."
-        },
-        {
-          "title": "사용자 경험 개선",
-          "content": "초기 사용자 피드백을 통해 UI/UX 개선이 필요하다는 의견을 받았습니다. 이를 반영하여 인터페이스를 직관적으로 재설계하고, 반응형 디자인을 적용하여 다양한 기기에서 최적의 사용자 경험을 제공하도록 개선했습니다."
-        }
-      ],
-      "team": "7인 팀 프로젝트[FE 4, BE 2, DE 1]",
-      "role": "프로젝트 기획 및 FE 기본 구조 및 대시보드 개발",
-      "period": "2025.07 ~ 2025.08",
-      "imgUrl": "todoList",
-      "img": 4,
-      "link": "https://modudo.shop",
-      "github": "https://github.com/CODEIT-FESI-10-5/frontend",
-      "skills": {
-        "Frontend": [
-          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
-          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
-          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
-          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
-          { "name": "Msw", "img": "/skill/Msw.svg" }
-        ],
-        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
-        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
-        "Tools": [
-          { "name": "Git", "img": "/skill/Git.svg" },
-          { "name": "Jira", "img": "/skill/Jira.svg" },
-          { "name": "Swagger", "img": "/skill/Swagger.svg" }
-        ]
-      }
-    },
-    {
-      "title": "AI 이력서/자기소개서 첨삭 서비스",
-      "content": "사용자가 작성한 이력서와 자기소개서를 AI가 분석하고 첨삭을 제공하는 서비스입니다. 사용자는 첨삭된 내용으로 모의 면접을 연습할 수 있습니다.",
-      "projectOverview": {
-        "content": "AI 기술을 활용하여 사용자가 작성한 이력서와 자기소개서를 분석하고, 개선할 수 있는 첨삭 서비스를 제공하는 것을 목표로 합니다. 또한, 사용자가 첨삭된 내용을 바탕으로 모의 면접을 연습할 수 있는 기능도 포함되어 있습니다.",
-        "contentDetail": ["AI 기반 이력서 및 자기소개서 첨삭 기능 제공", "첨삭된 내용을 바탕으로 모의 면접 연습 기능 제공"]
-      },
-      "detailContent": [
-        {
-          "title": "AI 첨삭 기능",
-          "content": ["사용자가 작성한 이력서와 자기소개서를 AI가 분석하여 첨삭 제공", "첨삭된 내용을 바탕으로 사용자가 개선할 수 있는 구체적인 피드백 제공"]
-        },
-        {
-          "title": "모의 면접 연습 기능",
-          "content": ["첨삭된 내용을 바탕으로 사용자가 모의 면접을 연습할 수 있는 기능 구현", "음성 인식 및 피드백 제공을 통해 실제 면접 대비 가능"]
-        }
-      ],
-      "troubleshooting": [
-        {
-          "title": "AI 분석 정확도 개선",
-          "content": "초기 AI 모델이 제공하는 첨삭의 정확도가 낮아 사용자 만족도가 떨어지는 문제를 발견했습니다. 이를 해결하기 위해 다양한 이력서 및 자기소개서 데이터를 수집하여 모델을 재학습시키고, 피드백 루프를 통해 지속적으로 성능을 개선했습니다."
-        },
-        {
-          "title": "음성 인식 오류 수정",
-          "content": "모의 면접 연습 기능에서 음성 인식이 특정 발음이나 억양에서 오류를 발생시키는 문제를 발견했습니다. 이를 해결하기 위해 음성 인식 엔진의 설정을 최적화하고, 다양한 발음 데이터를 추가하여 인식률을 향상시켰습니다."
-        },
-        {
-          "title": "사용자 인터페이스 개선",
-          "content": "사용자 피드백을 통해 인터페이스가 직관적이지 않다는 의견을 받았습니다. 이를 반영하여 UI/UX 디자인을 재검토하고, 사용자 흐름을 단순화하여 누구나 쉽게 사용할 수 있도록 개선했습니다."
-        }
-      ],
-      "team": "5인 팀 프로젝트[FE 1, BE 4]",
-      "role": "FE 개발 기여도 100%",
-      "period": "2025.09 ~ 2025.10",
-      "imgUrl": "CvMento",
-      "img": 5,
-      "link": "https://cvmento.shop",
-      "github": "https://github.com/sdc9787/AIBE2_FinalProject_CodeHansabari_FE",
-      "skills": {
-        "Frontend": [
-          { "name": "Next.js", "img": "/skill/NextJS-Light.svg" },
-          { "name": "TypeScript", "img": "/skill/TypeScript.svg" },
-          { "name": "Tailwind", "img": "/skill/TailwindCSS-Light.svg" },
-          { "name": "TanStack Query", "img": "/skill/TanStackQuery.svg" },
-          { "name": "Msw", "img": "/skill/Msw.svg" }
-        ],
-        "StateManagement": [{ "name": "Zustand", "img": "/skill/Zustand.svg" }],
-        "Deployment": [{ "name": "Vercel", "img": "/skill/Vercel-Light.svg" }],
-        "Tools": [
-          { "name": "Git", "img": "/skill/Git.svg" },
-          { "name": "Jira", "img": "/skill/Jira.svg" },
-          { "name": "Swagger", "img": "/skill/Swagger.svg" }
         ]
       }
     }
