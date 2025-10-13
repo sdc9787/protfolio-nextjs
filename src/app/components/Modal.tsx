@@ -141,7 +141,7 @@ export const Modal = ({ selectedProject, isOpen, onClose }: ModalProps) => {
                       </h3>
                       <div className="space-y-4">
                         {Array.isArray(selectedProject.detailContent) &&
-                          selectedProject.detailContent.map((detail: any, index: number) => (
+                          selectedProject.detailContent.map((detail, index: number) => (
                             <div key={index} className="bg-card-bg rounded-xl p-4 sm:p-5">
                               <h4 className="text-base sm:text-lg font-bold text-white mb-3">{detail.title}</h4>
                               <ul className="space-y-2">
