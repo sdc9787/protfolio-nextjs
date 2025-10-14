@@ -1,7 +1,7 @@
 import { Project, SkillItem } from "../type";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 interface ModalProps {
   selectedProject: Project;
@@ -12,6 +12,35 @@ interface ModalProps {
 export const Modal = ({ selectedProject, isOpen, onClose }: ModalProps) => {
   const [imageOrientations, setImageOrientations] = useState<{ [key: number]: "portrait" | "landscape" }>({});
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
+
+  // 모달이 열렸을 때 body 스크롤 방지
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "unset";
+    }
+
+    // 클린업
+    return () => {
+      document.body.style.overflow = "unset";
+    };
+  }, [isOpen]);
+
+  // 이미지 확대 모달이 열렸을 때도 스크롤 방지
+  useEffect(() => {
+    if (selectedImage) {
+      document.body.style.overflow = "hidden";
+    } else if (!isOpen) {
+      document.body.style.overflow = "unset";
+    }
+
+    return () => {
+      if (!isOpen) {
+        document.body.style.overflow = "unset";
+      }
+    };
+  }, [selectedImage, isOpen]);
 
   const handleImageLoad = (index: number, event: React.SyntheticEvent<HTMLImageElement>) => {
     const img = event.currentTarget;
