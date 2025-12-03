@@ -44,6 +44,7 @@ export type Project = {
   link: string | null;
   github: string;
   skills: ProjectSkillGroups;
+  isVertical?: boolean;
 };
 
 export type education = {

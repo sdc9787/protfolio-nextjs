@@ -1,16 +1,44 @@
 @import "tailwindcss";
 
 :root {
-  --background: #111111; /* 브랜드 컬러 변경*/
-  --foreground: #ffffff; /* 브랜드 컬러 변경*/
+  /* Modern Dark Theme Palette - Lighter Version */
+  --background: #1a1a1a;
+  --foreground: #f3f4f6;
+  
+  /* Accents */
+  --primary: #60a5fa; /* Blue 400 */
+  --primary-foreground: #ffffff;
+  --secondary: #a78bfa; /* Violet 400 */
+  --accent: #f472b6; /* Pink 400 */
+  
+  /* Surface Colors */
+  --card: rgba(255, 255, 255, 0.08);
+  --card-hover: rgba(255, 255, 255, 0.12);
+  --border: rgba(255, 255, 255, 0.15);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-noto-sans-kr);
-  --font-mono: var(--font-roboto);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-card: var(--card);
+  --color-card-hover: var(--card-hover);
+  --color-border: var(--border);
+  
+  --font-sans: var(--font-pretendard), "Inter", sans-serif;
+  --font-mono: var(--font-roboto-mono), monospace;
+  
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
 }
+
 * {
   box-sizing: border-box;
 }
@@ -20,136 +48,61 @@ html {
 }
 
 body {
-  font-family: "Noto Sans KR", "Roboto", sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
 }
 
-div {
-  color: #efeff1;
+/* Glassmorphism Utilities */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-input,
-textarea,
-button {
-  font-family: "Noto Sans KR", "Roboto", sans-serif;
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  @apply rounded-2xl transition-all duration-300;
 }
 
-.content-box {
-  @apply bg-[#373737] text-white p-6 rounded-2xl;
+/* .glass-card:hover {
+  background: var(--card-hover);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+} */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-@theme {
-  --animate-typing: blink 1s step-end infinite;
-
-  --animate-bounce-in-top: bounce-in-top 1.5s both;
-  --animate-scale-in-bottom: scale-in-bottom 0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-  --animate-scale-out-bottom: scale-out-bottom 0.15s cubic-bezier(0.55, 0.085, 0.68, 0.53) both;
-
-  --color-title-white: #f1f2f5;
-  --color-content-white: #efeff1;
-  --color-dark-bg: #252525;
-  --color-card-bg: #373737;
-  --color-nav-bg: rgba(55, 55, 55, 0.3);
-
-  @keyframes blink {
-    0%,
-    100% {
-      border-color: transparent;
-    }
-    50% {
-      border-color: white;
-    }
-  }
-  @keyframes scale-in-bottom {
-    0% {
-      transform: scale(0);
-      transform-origin: 50% 100%;
-      opacity: 1;
-    }
-    100% {
-      transform: scale(1);
-      transform-origin: 50% 100%;
-      opacity: 1;
-    }
-  }
-  @keyframes scale-out-bottom {
-    0% {
-      transform: scale(1);
-      transform-origin: 50% 100%;
-      opacity: 1;
-    }
-    100% {
-      transform: scale(0);
-      transform-origin: 50% 100%;
-      opacity: 1;
-    }
-  }
+::-webkit-scrollbar-track {
+  background: var(--background);
 }
 
-@keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
 }
 
-.section-hidden {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
 }
 
-.section-visible {
-  animation: fadeInUp 0.5s ease forwards;
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  letter-spacing: -0.02em;
 }
 
-/* 캐러셀 스타일 */
-.perspective-500 {
-  perspective: 500px;
-}
-
-.transform-preserve-3d {
-  transform-style: preserve-3d;
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-.carousel .card-container {
-  animation: fadeIn 0.5s ease-out;
-}
-
-/* 커스텀 속성을 위한 스타일 */
-:root {
-  --purple: #8b5cf6;
-  --pink: #ec4899;
-  --gray: #9ca3af;
-  --black: #1f2937;
-}
-
-/* 캐러셀 내부 이미지 호버 효과 */
-.carousel img {
-  transition: transform 0.3s ease;
-}
-
-.carousel:hover img:not(:hover) {
-  transform: scale(1.02);
-}
-
-/* 이미지 인디케이터 스타일 */
-.carousel button.rounded-full {
-  transition: all 0.2s ease;
-}
-
-.carousel button.rounded-full:hover {
-  transform: scale(1.2);
+.text-gradient {
+  background: linear-gradient(to right, var(--primary), var(--secondary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }

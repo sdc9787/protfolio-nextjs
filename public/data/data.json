@@ -347,6 +347,7 @@
       "img": 19,
       "link": null,
       "github": "https://github.com/sdc9787/pet-sitter-pwa",
+      "isVertical": true,
       "skills": {
         "Frontend": [
           { "name": "React", "img": "/skill/React-Light.svg" },
